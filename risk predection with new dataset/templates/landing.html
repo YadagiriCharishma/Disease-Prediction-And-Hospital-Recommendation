@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Landing | Disease Prediction{% endblock %}
+{% block show_nav %}{% endblock %}
+{% block body_class %}landing-body{% endblock %}
+{% block content %}
+<section class="landing-hero">
+  <div class="landing-overlay">
+    <h1>Disease Prediction System</h1>
+    <p>Advanced AI-powered healthcare diagnostics at your fingertips</p>
+    <div class="actions center">
+      <a class="btn btn-light" href="{{ url_for('home') }}">Get Started</a>
+      <a class="btn btn-outline" href="{{ url_for('logout') if session.get('user_id') else url_for('login') }}">Exit</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

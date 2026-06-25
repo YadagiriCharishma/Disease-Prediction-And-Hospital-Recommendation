@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Prediction Dashboard{% endblock %}
+{% block content %}
+<section class="prediction-shell">
+  <h2 class="prediction-title">Disease Prediction System</h2>
+  <div class="grid2 compact-gap">
+    <div class="card compact-card">
+      <h3>Location (hospitals)</h3>
+      <label>City or area<input id="location" placeholder="e.g. Hyderabad"></label>
+      <label>Duration (days)<input id="duration" type="number" min="1" value="1" placeholder="e.g. 5"></label>
+      <div class="loc-actions">
+        <button type="button" id="use-city-btn" class="btn btn-secondary">Use city</button>
+        <button type="button" id="use-gps-btn" class="btn btn-green">GPS</button>
+      </div>
+      <p id="location-status" class="muted small-text"></p>
+    </div>
+    <div class="card compact-card">
+      <h3>Past disease history</h3>
+      <div class="chips">
+        <button class="chip" data-chip="Diabetes">Diabetes</button>
+        <button class="chip" data-chip="Hypertension">Hypertension</button>
+        <button class="chip" data-chip="Heart Disease">Heart Disease</button>
+        <button class="chip" data-chip="Asthma">Asthma</button>
+        <button class="chip" data-chip="Thyroid">Thyroid</button>
+        <button class="chip" data-chip="Allergy">Allergy</button>
+        <button class="chip" data-chip="Other">Other</button>
+      </div>
+      <textarea id="other-history" placeholder="Other medical history..." hidden></textarea>
+    </div>
+  </div>
+
+  <div class="card symptom-panel">
+    <h3>Symptoms</h3>
+    <input id="symptom-input" placeholder="Type symptom and press Enter">
+    <ul id="autocomplete" class="autocomplete"></ul>
+    <div id="selected-symptoms" class="pill-wrap"></div>
+    <p id="symptom-count">Number of symptoms: 0</p>
+    <button id="predict-btn" class="btn">Next</button>
+    <button id="reset-btn" class="btn btn-secondary">New Prediction</button>
+    <p id="loading" hidden>Generating prediction...</p>
+    <p id="error" class="error"></p>
+  </div>
+
+  <div class="card" id="result-card" hidden>
+    <h3>Top Predictions</h3>
+    <div id="predictions"></div>
+    <h4>LIME Explanation</h4>
+    <p id="lime-text"></p>
+    <h4>AI Summary</h4>
+    <p id="ai-summary"></p>
+  </div>
+
+  <div class="card" id="hospitals-card" hidden>
+    <h3>Nearby Hospitals</h3>
+    <div id="hospitals"></div>
+  </div>
+
+  <div class="card" id="download-card" hidden>
+    <h3>Download Report</h3>
+    <a id="download-report-link" class="btn" href="#">Download PDF</a>
+  </div>
+
+  <div class="card">
+    <h3>Downloads Center</h3>
+    <div class="downloads">
+      <a class="btn btn-secondary" href="{{ url_for('download_model') }}">Download Trained Models</a>
+      <a class="btn btn-secondary" href="{{ url_for('download_dataset') }}">Download Dataset</a>
+      <a class="btn btn-secondary" href="{{ url_for('download_columns') }}">Download Feature Columns</a>
+      <a class="btn btn-secondary" href="{{ url_for('download_report_file') }}">Download Accuracy Report</a>
+      <a class="btn btn-secondary" href="{{ url_for('download_confusion_matrix') }}">Download Confusion Matrix</a>
+    </div>
+  </div>
+</section>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

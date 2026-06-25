@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero-strip">
+  <h1>Welcome to Disease Prediction System</h1>
+  <p>Advanced AI-powered disease prediction and healthcare recommendations</p>
+</section>
+
+<section class="feature-row">
+  <article class="feature-card">
+    <div class="feature-icon">🧠</div>
+    <h3>AI-Powered Analysis</h3>
+    <p>Advanced machine learning algorithms for accurate disease prediction</p>
+  </article>
+  <article class="feature-card">
+    <div class="feature-icon">🩺</div>
+    <h3>Expert Recommendations</h3>
+    <p>Get specialist recommendations and treatment planning support</p>
+  </article>
+  <article class="feature-card">
+    <div class="feature-icon">💓</div>
+    <h3>Health Insights</h3>
+    <p>Detailed health analysis and preventive care suggestions</p>
+  </article>
+</section>
+
+<section class="stats-row">
+  <div><h2>98%</h2><p>Prediction Accuracy</p></div>
+  <div><h2>50+</h2><p>Diseases Covered</p></div>
+  <div><h2>1000+</h2><p>Happy Users</p></div>
+</section>
+
+<section class="cta-strip">
+  <h2>Ready to Get Started?</h2>
+  <p>Experience the power of AI in healthcare</p>
+  {% if session.get('user_id') %}
+  <a class="btn btn-green" href="{{ url_for('prediction_page') }}">Get Started Now</a>
+  {% else %}
+  <a class="btn btn-green" href="{{ url_for('login') }}">Get Started Now</a>
+  {% endif %}
+</section>
+{% endblock %}

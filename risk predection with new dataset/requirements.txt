@@ -1,0 +1,10 @@
+flask
+flask-mail
+python-dotenv
+scikit-learn
+pandas
+numpy
+joblib
+reportlab
+lime
+requests

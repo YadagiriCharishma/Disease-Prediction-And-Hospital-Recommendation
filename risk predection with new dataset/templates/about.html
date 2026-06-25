@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<section class="about-wrap">
+  <h1>About Our Project</h1>
+  <p>We are revolutionizing healthcare through AI-powered disease prediction and personalized recommendations.</p>
+  <div class="about-tabs">
+    <button class="btn tab-btn" data-modal="modal-abstract">Abstract</button>
+    <button class="btn tab-btn" data-modal="modal-intro">Introduction</button>
+    <button class="btn tab-btn" data-modal="modal-conclusion">Conclusion</button>
+  </div>
+
+  <div class="feature-row">
+    <article class="feature-card">
+      <div class="feature-icon">🧠</div>
+      <h3>AI Technology</h3>
+      <p>Advanced machine learning algorithms for accurate predictions</p>
+    </article>
+    <article class="feature-card">
+      <div class="feature-icon">🩺</div>
+      <h3>Expert Care</h3>
+      <p>Specialized doctor recommendations and treatment planning</p>
+    </article>
+  </div>
+</section>
+
+<section class="mission-strip">
+  <h2>Our Mission</h2>
+  <p>To make healthcare more accessible and efficient through technology, providing accurate disease predictions and personalized medical recommendations.</p>
+</section>
+
+<div class="modal-backdrop" id="modal-abstract">
+  <div class="modal-card">
+    <button class="modal-close" data-close>&times;</button>
+    <h2>ABSTRACT</h2>
+    <p>Hospital recommendation systems are vital in modern healthcare management. This platform combines data mining with machine learning to improve early disease recognition, support clinical decisions, and provide reliable recommendations for patients and providers.</p>
+  </div>
+</div>
+<div class="modal-backdrop" id="modal-intro">
+  <div class="modal-card">
+    <button class="modal-close" data-close>&times;</button>
+    <h2>INTRODUCTION</h2>
+    <ul>
+      <li>Healthcare professionals diagnose and treat diverse medical conditions.</li>
+      <li>Diagnosis is a crucial first step in protecting health and well-being.</li>
+      <li>Machine learning enables faster, data-driven, and more accurate risk prediction.</li>
+    </ul>
+  </div>
+</div>
+<div class="modal-backdrop" id="modal-conclusion">
+  <div class="modal-card">
+    <button class="modal-close" data-close>&times;</button>
+    <h2>Conclusion</h2>
+    <p>The random-forest based approach improves precision and reliability for disease prediction and recommendations. By combining quality medical data with robust models, the system helps improve outcomes through timely and informed decision-making.</p>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='js/ui.js') }}"></script>
+{% endblock %}

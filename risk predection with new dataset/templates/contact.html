@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+<section class="contact-grid">
+  <article class="card contact-card">
+    <h2>Get in Touch</h2>
+    <p class="muted">Have questions? We'd love to hear from you.</p>
+    <form class="contact-form" onsubmit="event.preventDefault();alert('Message captured.');">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Subject" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </article>
+
+  <article class="card contact-card">
+    <h2>Contact Information</h2>
+    <p class="muted">Feel free to reach out to us through any of these channels.</p>
+    <div class="contact-item">
+      <h3>Address</h3>
+      <p>123 Healthcare Street<br>Medical District<br>City, State 12345</p>
+    </div>
+    <div class="contact-item">
+      <h3>Phone</h3>
+      <p>+1 (555) 123-4567</p>
+    </div>
+    <div class="contact-item">
+      <h3>Email</h3>
+      <p>info@diseaseprediction.com</p>
+    </div>
+  </article>
+</section>
+{% endblock %}
