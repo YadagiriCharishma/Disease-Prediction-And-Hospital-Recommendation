@@ -884,9 +884,9 @@ Suggested improvements for production readiness:
 **Team Members( Batch -no -07)**
 |Name|	Role|
 | :--- | :--- |
-|'Yadagiri Charishma'|	Data Preprocessing, Algorithm Implementation, Model Training, Testing & Disease Prediction, Documentation|
-|'Kandregula Sai Sri'|	Backend Logic, API Development & System Integration|
-|'Alla Madhuri'| Database Design, Data Storage, Retrieval & Prediction History Management|
-| 'Nethala Syam Raviteja' |	UI Development, Dashboard Design & Graph Visualization |
+|Yadagiri Charishma|	Data Preprocessing, Algorithm Implementation, Model Training, Testing & Disease Prediction, Documentation|
+|Kandregula Sai Sri|	Backend Logic, API Development & System Integration|
+| Alla Madhuri| Database Design, Data Storage, Retrieval & Prediction History Management|
+| Nethala Syam Raviteja |	UI Development, Dashboard Design & Graph Visualization |
 
 
