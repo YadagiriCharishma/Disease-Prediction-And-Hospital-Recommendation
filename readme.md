@@ -882,10 +882,11 @@ Suggested improvements for production readiness:
 **Document prepared for:** Risk Prediction with New Dataset project  
 **For questions or extensions:** Refer to source code comments and this documentation alongside the Jupyter notebook training outputs.
 **Team Members( Batch -no -07)**
-Name	Role
-Yadagiri Charishma	Data Preprocessing, Algorithm Implementation, Model Training, Testing & Disease Prediction, Documentation
-Kandregula Sai Sri	Backend Logic, API Development & System Integration
-Alla Madhuri	Database Design, Data Storage, Retrieval & Prediction History Management
-Nethala Syam Raviteja	UI Development, Dashboard Design & Graph Visualization 
+|Name|	Role|
+| :--- | :--- |
+|'Yadagiri Charishma'|	Data Preprocessing, Algorithm Implementation, Model Training, Testing & Disease Prediction, Documentation|
+|'Kandregula Sai Sri'|	Backend Logic, API Development & System Integration|
+|'Alla Madhuri'| Database Design, Data Storage, Retrieval & Prediction History Management|
+| 'Nethala Syam Raviteja' |	UI Development, Dashboard Design & Graph Visualization |
 
 
